@@ -169,7 +169,7 @@ async function handleLogin() {
 }
 
 // API endpoint
-const API_URL = "https://x2g8vv.mockapi.dog/";
+const API_URL = "https://trt6o4.mockapi.dog/";
 
 // Gọi API để validate mã phần mềm
 async function validateSoftwareCode(code) {

@@ -1,6 +1,6 @@
 
 mockapi.dog
-https://x2g8vv.mockapi.dog/
+https://trt6o4.mockapi.dog/
 [{"ma1":"123","ma2":"456"}]
 
 https://tempdukviet.click/mailbox
