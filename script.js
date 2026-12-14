@@ -301,6 +301,7 @@ async function handleActivation(event) {
 async function showWaitingScreen() {
     hideAllScreens();
     document.getElementById("waitingScreen").classList.remove("hidden");
+    document.getElementById("activationSuccessMessage").classList.add("hidden");
 
     try {
         // Lấy thời gian countdown từ API
@@ -334,7 +335,7 @@ function startCountdown(initialTime) {
             totalSeconds--;
         } else {
             clearInterval(countdownTimer);
-            alert("Kích hoạt hoàn tất!");
+            document.getElementById("activationSuccessMessage").classList.remove("hidden");
         }
     }
 
